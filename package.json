@@ -1,0 +1,16 @@
+{
+  "name": "baoyu-prompt-library",
+  "version": "1.0.0",
+  "description": "Browse, search, and use Guizang's high-quality AI prompts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run scripts/main.ts"
+  },
+  "keywords": ["prompts", "ai", "image-generation", "video-generation"],
+  "author": "Baoyu",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
